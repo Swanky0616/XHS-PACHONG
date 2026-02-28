@@ -1,0 +1,13 @@
+{
+  "rules": {
+    "minLikes": 100,
+    "groupA": "1000-9000粉",
+    "groupB": "9000粉以上"
+  },
+  "authMode": "storageState",
+  "crawledCount": 500,
+  "baselineCount": 353,
+  "midCount": 353,
+  "highCount": 0,
+  "generatedAt": "2026-02-27T13:40:08.034Z"
+}

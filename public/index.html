@@ -1,0 +1,68 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>小红书流量抓取与关键词分析</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <h1>小红书近30天高赞内容分析</h1>
+        <p>规则：近30天、点赞>=100；优先方向：AI/音乐/AI音乐/英语/钢琴/吉他，同时保留部分其他方向。</p>
+      </section>
+
+      <section class="panel controls">
+        <label>
+          抓取数量（100-1000）
+          <input id="limitInput" type="number" min="100" max="1000" value="500" />
+        </label>
+        <button id="runBtn">开始自动抓取</button>
+        <p id="statusText">状态：待开始</p>
+      </section>
+
+      <section class="panel">
+        <h2>关键词 Top20（标题高频词/短语）</h2>
+        <div class="table-wrap">
+          <table id="keywordTable">
+            <thead>
+              <tr>
+                <th>排名</th>
+                <th>关键词</th>
+                <th>出现次数</th>
+                <th>该词最高点赞</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>内容列表</h2>
+        <div class="table-wrap">
+          <table id="noteTable">
+            <thead>
+              <tr>
+                <th>排名</th>
+                <th>标题</th>
+                <th>点赞</th>
+                <th>收藏</th>
+                <th>转发</th>
+                <th>发布时间</th>
+                <th>链接</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel muted" id="saveInfo"></section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
+

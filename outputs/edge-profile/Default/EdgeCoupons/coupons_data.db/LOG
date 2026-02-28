@@ -1,0 +1,6 @@
+2026/02/27-21:18:07.713 3e58 Reusing MANIFEST D:\trae\pachong\outputs\edge-profile\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/02/27-21:18:07.714 3e58 Recovering log #4
+2026/02/27-21:18:07.714 3e58 Reusing old log D:\trae\pachong\outputs\edge-profile\Default\EdgeCoupons/coupons_data.db/000004.log 
+2026/02/27-21:18:07.748 4b18 Level-0 table #8: started
+2026/02/27-21:18:07.750 4b18 Level-0 table #8: 681688 bytes OK
+2026/02/27-21:18:07.751 4b18 Delete type=0 #4

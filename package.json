@@ -1,0 +1,14 @@
+﻿{
+  "name": "xhs-hot-h5",
+  "version": "1.0.0",
+  "private": true,
+  "description": "H5 tool for crawling Xiaohongshu hot content and keyword analysis",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "playwright": "^1.55.0"
+  }
+}

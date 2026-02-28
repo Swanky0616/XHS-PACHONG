@@ -1,0 +1,18 @@
+{
+  "rules": {
+    "minLikes": 100,
+    "priorityTerms": [
+      "ai",
+      "音乐",
+      "ai音乐",
+      "英语",
+      "钢琴",
+      "吉他"
+    ],
+    "priorityRatio": 0.7
+  },
+  "crawledCount": 841,
+  "selectedCount": 500,
+  "prioritySelectedCount": 30,
+  "generatedAt": "2026-02-28T07:11:16.631Z"
+}
