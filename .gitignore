@@ -1,0 +1,35 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json.*
+
+# Environment files
+.env
+.env.*
+
+# Logs and temp
+logs/
+*.log
+*.tmp
+*.temp
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+
+# Project outputs and browser profiles
+outputs/
+outputs/**/
+outputs/edge-profile/
+outputs/auth/
+
+# Coverage
+coverage/
+*.lcov
